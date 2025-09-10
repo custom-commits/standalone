@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "http://164.52.200.153/website/standalone/fashion-storefront/static/css/main.6d5b58ba.css",
+    "main.js": "http://164.52.200.153/website/standalone/fashion-storefront/static/js/main.b499f7ad.js",
+    "static/js/787.c4e7f8f9.chunk.js": "http://164.52.200.153/website/standalone/fashion-storefront/static/js/787.c4e7f8f9.chunk.js",
+    "static/media/spinner.gif": "http://164.52.200.153/website/standalone/fashion-storefront/static/media/spinner.ab6cafe870c426f7d0ae.gif",
+    "static/media/empty_cart.png": "http://164.52.200.153/website/standalone/fashion-storefront/static/media/empty_cart.67b978dab28439255335.png",
+    "static/media/no_products.png": "http://164.52.200.153/website/standalone/fashion-storefront/static/media/no_products.30dbd7f968e91fde47cf.png",
+    "static/media/revicons.eot": "http://164.52.200.153/website/standalone/fashion-storefront/static/media/revicons.a77de540a38981833f9e.eot",
+    "static/media/revicons.ttf": "http://164.52.200.153/website/standalone/fashion-storefront/static/media/revicons.57fd05d4ae650374c8de.ttf",
+    "static/media/empty-product-2.png": "http://164.52.200.153/website/standalone/fashion-storefront/static/media/empty-product-2.8691b3986e1d6f8223a0.png",
+    "static/media/revicons.woff": "http://164.52.200.153/website/standalone/fashion-storefront/static/media/revicons.e8746a624ed098489406.woff",
+    "static/media/shopping-basket.svg": "http://164.52.200.153/website/standalone/fashion-storefront/static/media/shopping-basket.9adabfc2b69ff5f09313c25c1dd80540.svg",
+    "index.html": "http://164.52.200.153/website/standalone/fashion-storefront/index.html",
+    "static/media/package.svg": "http://164.52.200.153/website/standalone/fashion-storefront/static/media/package.55d22afaa6f4a90bbea05542be014ffd.svg",
+    "static/media/logout.svg": "http://164.52.200.153/website/standalone/fashion-storefront/static/media/logout.cb89ff3b7b1ed1ae7a120b7344f74b2c.svg",
+    "static/media/location.svg": "http://164.52.200.153/website/standalone/fashion-storefront/static/media/location.9012b1ab61aaf9342cc5eee1b965da20.svg",
+    "static/media/user.svg": "http://164.52.200.153/website/standalone/fashion-storefront/static/media/user.39bce0a95d343748bc3db3fbb1f1d7b3.svg",
+    "static/media/search.svg": "http://164.52.200.153/website/standalone/fashion-storefront/static/media/search.f4c53e30d11042305d4c4e5308039322.svg",
+    "static/media/badge.svg": "http://164.52.200.153/website/standalone/fashion-storefront/static/media/badge.17eaa1eb71bed00b6502.svg",
+    "static/media/arrow_left.svg": "http://164.52.200.153/website/standalone/fashion-storefront/static/media/arrow_left.db6e2d88c7c35a775ce4.svg",
+    "static/media/arrow_right.svg": "http://164.52.200.153/website/standalone/fashion-storefront/static/media/arrow_right.f7c6ac6d310d3b82f0a0.svg",
+    "main.6d5b58ba.css.map": "http://164.52.200.153/website/standalone/fashion-storefront/static/css/main.6d5b58ba.css.map",
+    "main.b499f7ad.js.map": "http://164.52.200.153/website/standalone/fashion-storefront/static/js/main.b499f7ad.js.map",
+    "787.c4e7f8f9.chunk.js.map": "http://164.52.200.153/website/standalone/fashion-storefront/static/js/787.c4e7f8f9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6d5b58ba.css",
+    "static/js/main.b499f7ad.js"
+  ]
+}
